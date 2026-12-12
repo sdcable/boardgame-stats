@@ -1,0 +1,9 @@
+game_id,name,min_players,max_players,weight,category
+catan,Catan,3,4,2.3,Strategy
+wingspan,Wingspan,1,5,2.5,Engine Building
+azul,Azul,2,4,1.8,Abstract
+terraforming_mars,Terraforming Mars,1,5,3.3,Engine Building
+cascadia,Cascadia,1,4,1.9,Tile Placement
+carcassonne,Carcassonne,2,5,1.9,Tile Placement
+ticket_to_ride,Ticket to Ride,2,5,1.8,Family
+spirit_island,Spirit Island,1,4,4.1,Cooperative
